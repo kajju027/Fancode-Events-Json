@@ -1,17 +1,17 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "5/12/2026, 7:31:36 pm",
-  "total_matches": 38,
+  "updatedAt": "5/12/2026, 7:34:27 pm",
+  "total_matches": 39,
   "live_matches": 4,
-  "upcoming_matches": 34,
+  "upcoming_matches": 35,
   "matches": [
     {
       "category": "Cricket",
       "title": "Abu Dhabi Knight Riders Vs Gulf Giants",
-      "tournament": "DP World ILT20 2026",
+      "tournament": null,
       "match_id": "4251067",
       "status": "LIVE",
-      "startTime": "08:00:00 PM 05-12-2026",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251067_53162_ADKR_GG_FC-APP.jpg",
       "language": "ENGLISH",
       "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251067_eng.sonuxs.m3u8"
@@ -41,10 +41,10 @@
     {
       "category": "Formula 1",
       "title": "[DRM] ENG | Qualifying",
-      "tournament": "F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
+      "tournament": null,
       "match_id": "139530",
       "status": "LIVE",
-      "startTime": "07:30:00 PM 05-12-2026",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png",
       "language": "ENGLISH",
       "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/139530_eng.sonuxs.m3u8"
@@ -271,23 +271,23 @@
     },
     {
       "category": "Football",
-      "title": "Sydney FC vs Melbourne Victory",
-      "tournament": "A-League 2026-27",
-      "match_id": "4249867",
-      "status": "UPCOMING",
-      "startTime": "11:30:00 AM 06-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249867_53101_SYD_MLV_fc-Web_1792223293951.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Football",
       "title": "Getafe CF vs Valencia CF",
       "tournament": "LALIGA 2026-27",
       "match_id": "4247711",
       "status": "UPCOMING",
       "startTime": "11:00:00 PM 06-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4247711_53004_GEF_VAL_FC-Web.png",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Football",
+      "title": "Sydney FC vs Melbourne Victory",
+      "tournament": "A-League 2026-27",
+      "match_id": "4249867",
+      "status": "UPCOMING",
+      "startTime": "11:30:00 AM 06-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249867_53101_SYD_MLV_fc-Web_1792223293951.jpg",
       "language": null,
       "cnptv_cdn": null
     },
@@ -420,6 +420,17 @@
       "status": "UPCOMING",
       "startTime": "07:15:00 PM 07-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4248760_53053_PT_TFC_fc-web.jpg",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Cricket",
+      "title": "MI Emirates vs Gulf Giants",
+      "tournament": "DP World ILT20 2026",
+      "match_id": "4251070",
+      "status": "UPCOMING",
+      "startTime": "08:00:00 PM 07-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251070_53162_MIE_GG_FC-WEB.jpg",
       "language": null,
       "cnptv_cdn": null
     }
