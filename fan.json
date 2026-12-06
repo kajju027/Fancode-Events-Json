@@ -1,9 +1,9 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "6/12/2026, 4:41:56 pm",
-  "total_matches": 39,
+  "updatedAt": "6/12/2026, 4:46:04 pm",
+  "total_matches": 40,
   "live_matches": 3,
-  "upcoming_matches": 36,
+  "upcoming_matches": 37,
   "matches": [
     {
       "category": "Cricket",
@@ -30,13 +30,24 @@
     {
       "category": "Formula 1",
       "title": "[DRM] ENG | Race",
-      "tournament": "F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
+      "tournament": null,
       "match_id": "139531",
       "status": "LIVE",
-      "startTime": "06:30:00 PM 06-12-2026",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png",
       "language": "ENGLISH",
       "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/139531_eng.sonuxs.m3u8"
+    },
+    {
+      "category": "Football",
+      "title": "Burnley vs Preston North End F.C.",
+      "tournament": "EFL Championship 2026-27",
+      "match_id": "4250023",
+      "status": "UPCOMING",
+      "startTime": "05:30:00 PM 06-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250023_52993_BUR_PST_fc-web.jpg",
+      "language": null,
+      "cnptv_cdn": null
     },
     {
       "category": "Cricket",
@@ -57,17 +68,6 @@
       "status": "UPCOMING",
       "startTime": "08:30:00 PM 06-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Football",
-      "title": "Burnley vs Preston North End F.C.",
-      "tournament": "EFL Championship 2026-27",
-      "match_id": "4250023",
-      "status": "UPCOMING",
-      "startTime": "05:30:00 PM 06-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250023_52993_BUR_PST_fc-web.jpg",
       "language": null,
       "cnptv_cdn": null
     },
@@ -193,17 +193,6 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Golf",
-      "title": "Day 4 - World Feed",
-      "tournament": "Hero World Challenge 2026",
-      "match_id": "4251155",
-      "status": "UPCOMING",
-      "startTime": "10:00:00 PM 06-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
       "category": "Football",
       "title": "Pakhtakor Tashkent vs Tractor",
       "tournament": "AFC Champions League Elite 2026-27",
@@ -216,12 +205,12 @@
     },
     {
       "category": "Golf",
-      "title": "ATL vs LA",
-      "tournament": "WTGL 2026",
-      "match_id": "4250619",
+      "title": "Day 4 - World Feed",
+      "tournament": "Hero World Challenge 2026",
+      "match_id": "4251155",
       "status": "UPCOMING",
-      "startTime": "05:30:00 AM 07-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/8_web.png",
+      "startTime": "10:00:00 PM 06-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg",
       "language": null,
       "cnptv_cdn": null
     },
@@ -233,6 +222,17 @@
       "status": "UPCOMING",
       "startTime": "08:00:00 PM 07-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251070_53162_MIE_GG_FC-WEB.jpg",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Golf",
+      "title": "ATL vs LA",
+      "tournament": "WTGL 2026",
+      "match_id": "4250619",
+      "status": "UPCOMING",
+      "startTime": "05:30:00 AM 07-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/8_web.png",
       "language": null,
       "cnptv_cdn": null
     },
@@ -431,6 +431,17 @@
       "status": "UPCOMING",
       "startTime": "07:50:00 AM 09-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl.png",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Cricket",
+      "title": "Canada vs Italy",
+      "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+      "match_id": "4251182",
+      "status": "UPCOMING",
+      "startTime": "08:45:00 AM 09-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251182_53172_CAN_ITA_FC-Web.png",
       "language": null,
       "cnptv_cdn": null
     }
