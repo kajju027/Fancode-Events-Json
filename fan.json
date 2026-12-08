@@ -1,21 +1,10 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "9/12/2026, 3:27:36 am",
+  "updatedAt": "9/12/2026, 3:43:09 am",
   "total_matches": 38,
-  "live_matches": 2,
-  "upcoming_matches": 36,
+  "live_matches": 1,
+  "upcoming_matches": 37,
   "matches": [
-    {
-      "category": "Football",
-      "title": "West Ham United Vs Middlesbrough F.c.",
-      "tournament": null,
-      "match_id": "4250024",
-      "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250024_52993_WHU_MIDD_fc-web.jpg",
-      "language": "ENGLISH",
-      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4250024_eng.sonuxs.m3u8"
-    },
     {
       "category": "Hockey",
       "title": "France Vs Great Britain",
@@ -420,6 +409,17 @@
       "status": "UPCOMING",
       "startTime": "02:30:00 PM 10-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Cricket",
+      "title": "South Africa vs Bangladesh",
+      "tournament": "Bangladesh tour of South Africa, 2026",
+      "match_id": "4250655",
+      "status": "UPCOMING",
+      "startTime": "09:30:00 PM 10-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/BAN_Mini.png",
       "language": null,
       "cnptv_cdn": null
     }
