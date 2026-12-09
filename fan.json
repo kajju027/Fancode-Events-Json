@@ -1,10 +1,43 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "10/12/2026, 1:13:46 am",
+  "updatedAt": "10/12/2026, 1:25:01 am",
   "total_matches": 36,
-  "live_matches": 0,
-  "upcoming_matches": 36,
+  "live_matches": 3,
+  "upcoming_matches": 33,
   "matches": [
+    {
+      "category": "Football",
+      "title": "Southampton F.c. Vs Burnley",
+      "tournament": "EFL Championship 2026-27",
+      "match_id": "4250025",
+      "status": "LIVE",
+      "startTime": "01:30:00 AM 10-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250025_52993_SOU_BUR_fc-web.jpg",
+      "language": "ENGLISH",
+      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4250025_eng.sonuxs.m3u8"
+    },
+    {
+      "category": "Football",
+      "title": "Castellón Vs Eibar",
+      "tournament": "LALIGA Hypermotion 2026-27",
+      "match_id": "4250588",
+      "status": "LIVE",
+      "startTime": "01:30:00 AM 10-12-2026",
+      "image": "https://images.fancode.com/aig/match/v1794987058485/4250588_CASACARDS_SPORTY_APP.png",
+      "language": "ENGLISH",
+      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4250588_eng.sonuxs.m3u8"
+    },
+    {
+      "category": "Football",
+      "title": "Fc Andorra Vs Rcd Mallorca",
+      "tournament": "LALIGA Hypermotion 2026-27",
+      "match_id": "4250590",
+      "status": "LIVE",
+      "startTime": "01:30:00 AM 10-12-2026",
+      "image": "https://images.fancode.com/aig/match/v1794987037617/4250590_CASACARDS_SPORTY_APP.png",
+      "language": "ENGLISH",
+      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4250590_eng.sonuxs.m3u8"
+    },
     {
       "category": "Cricket",
       "title": "Australia vs New Zealand",
@@ -17,17 +50,6 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Football",
-      "title": "Southampton F.C. vs Burnley",
-      "tournament": "EFL Championship 2026-27",
-      "match_id": "4250025",
-      "status": "UPCOMING",
-      "startTime": "01:30:00 AM 10-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250025_52993_SOU_BUR_fc-web.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
       "category": "Cricket",
       "title": "South Africa vs Bangladesh",
       "tournament": "Bangladesh tour of South Africa, 2026",
@@ -35,28 +57,6 @@
       "status": "UPCOMING",
       "startTime": "09:30:00 PM 10-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Football",
-      "title": "Castellón vs Eibar",
-      "tournament": "LALIGA Hypermotion 2026-27",
-      "match_id": "4250588",
-      "status": "UPCOMING",
-      "startTime": "01:30:00 AM 10-12-2026",
-      "image": "https://images.fancode.com/aig/match/v1795678540542/4250588_CASACARDS_APP.png",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Football",
-      "title": "FC Andorra vs RCD Mallorca",
-      "tournament": "LALIGA Hypermotion 2026-27",
-      "match_id": "4250590",
-      "status": "UPCOMING",
-      "startTime": "01:30:00 AM 10-12-2026",
-      "image": "https://images.fancode.com/aig/match/v1795678540521/4250590_CASACARDS_APP.png",
       "language": null,
       "cnptv_cdn": null
     },
