@@ -1,6 +1,6 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "9/12/2026, 12:53:14 pm",
+  "updatedAt": "9/12/2026, 1:09:07 pm",
   "total_matches": 37,
   "live_matches": 4,
   "upcoming_matches": 33,
@@ -41,10 +41,10 @@
     {
       "category": "Cricket",
       "title": "Nepal A Vs Maldives",
-      "tournament": "Gelephu Men's T20I Series 2026",
+      "tournament": null,
       "match_id": "4251326",
       "status": "LIVE",
-      "startTime": "01:00:00 PM 09-12-2026",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251326_53177_NEP-A_MDV_fc-app.jpg",
       "language": "ENGLISH",
       "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251326_eng.sonuxs.m3u8"
@@ -248,6 +248,17 @@
       "cnptv_cdn": null
     },
     {
+      "category": "Tennis",
+      "title": "World Feed",
+      "tournament": "ATP Next Gen Finals 2026",
+      "match_id": "4251156",
+      "status": "UPCOMING",
+      "startTime": "02:00:00 PM 09-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
       "category": "Cricket",
       "title": "Mumbai Xtreme vs UP Challengers",
       "tournament": "Super T10 League 2026",
@@ -277,17 +288,6 @@
       "status": "UPCOMING",
       "startTime": "02:00:00 PM 10-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Tennis",
-      "title": "World Feed",
-      "tournament": "ATP Next Gen Finals 2026",
-      "match_id": "4251156",
-      "status": "UPCOMING",
-      "startTime": "02:00:00 PM 09-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg",
       "language": null,
       "cnptv_cdn": null
     },
@@ -325,17 +325,6 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Hockey",
-      "title": "Argentina Women vs China Women",
-      "tournament": "FIH Pro League Women's Season 8 2026",
-      "match_id": "4251421",
-      "status": "UPCOMING",
-      "startTime": "06:00:00 AM 10-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251421_53183_ARG-W_CHN-W_FC-WEB.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
       "category": "Cricket",
       "title": "UP Challengers vs Chennai Kings",
       "tournament": "Super T10 League 2026",
@@ -343,6 +332,17 @@
       "status": "UPCOMING",
       "startTime": "05:00:00 PM 10-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Hockey",
+      "title": "Argentina Women vs China Women",
+      "tournament": "FIH Pro League Women's Season 8 2026",
+      "match_id": "4251421",
+      "status": "UPCOMING",
+      "startTime": "06:00:00 AM 10-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251421_53183_ARG-W_CHN-W_FC-WEB.jpg",
       "language": null,
       "cnptv_cdn": null
     },
