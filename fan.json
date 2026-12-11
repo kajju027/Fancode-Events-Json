@@ -1,21 +1,10 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "11/12/2026, 12:32:11 pm",
-  "total_matches": 38,
+  "updatedAt": "11/12/2026, 12:52:47 pm",
+  "total_matches": 37,
   "live_matches": 2,
-  "upcoming_matches": 36,
+  "upcoming_matches": 35,
   "matches": [
-    {
-      "category": "Cricket",
-      "title": "Australia Vs New Zealand",
-      "tournament": null,
-      "match_id": "4250959",
-      "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png",
-      "language": "ENGLISH",
-      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4250959_eng.sonuxs.m3u8"
-    },
     {
       "category": "Cricket",
       "title": "Mumbai Xtreme Vs Chennai Kings",
@@ -29,14 +18,14 @@
     },
     {
       "category": "Cricket",
-      "title": "Bhutan vs Thailand",
-      "tournament": "Gelephu Men's T20I Series 2026",
+      "title": "Bhutan Vs Thailand",
+      "tournament": null,
       "match_id": "4251328",
-      "status": "UPCOMING",
-      "startTime": "01:00:00 PM 11-12-2026",
+      "status": "LIVE",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251322_53177_BHU_THA_fc-web.jpg",
-      "language": null,
-      "cnptv_cdn": null
+      "language": "ENGLISH",
+      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251328_eng.sonuxs.m3u8"
     },
     {
       "category": "Cricket",
@@ -358,17 +347,6 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Hockey",
-      "title": "Great Britain Women vs China Women",
-      "tournament": "FIH Pro League Women's Season 8 2026",
-      "match_id": "4251423",
-      "status": "UPCOMING",
-      "startTime": "06:00:00 AM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251423_53183_GBR-W_CHN-W_FC-WEB.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
       "category": "Cricket",
       "title": "Mumbai Xtreme vs Delhi Legends",
       "tournament": "Super T10 League 2026",
@@ -376,6 +354,17 @@
       "status": "UPCOMING",
       "startTime": "05:00:00 PM 12-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Hockey",
+      "title": "Great Britain Women vs China Women",
+      "tournament": "FIH Pro League Women's Season 8 2026",
+      "match_id": "4251423",
+      "status": "UPCOMING",
+      "startTime": "06:00:00 AM 12-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251423_53183_GBR-W_CHN-W_FC-WEB.jpg",
       "language": null,
       "cnptv_cdn": null
     },
@@ -392,23 +381,23 @@
     },
     {
       "category": "Football",
-      "title": "Auckland vs Sydney FC",
-      "tournament": "A-League 2026-27",
-      "match_id": "4249870",
-      "status": "UPCOMING",
-      "startTime": "09:30:00 AM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249870_53101_AFC_SYD_fc-Web_1792223292653.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Football",
       "title": "Stoke City F.C. vs West Bromwich Albion F.C.",
       "tournament": "EFL Championship 2026-27",
       "match_id": "4250027",
       "status": "UPCOMING",
       "startTime": "06:00:00 PM 12-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4250027_52993_STK_WBA_fc-web.jpg",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Football",
+      "title": "Auckland vs Sydney FC",
+      "tournament": "A-League 2026-27",
+      "match_id": "4249870",
+      "status": "UPCOMING",
+      "startTime": "09:30:00 AM 12-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249870_53101_AFC_SYD_fc-Web_1792223292653.jpg",
       "language": null,
       "cnptv_cdn": null
     },
