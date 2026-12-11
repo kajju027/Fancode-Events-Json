@@ -1,9 +1,9 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "11/12/2026, 6:41:13 pm",
+  "updatedAt": "11/12/2026, 7:28:56 pm",
   "total_matches": 38,
-  "live_matches": 5,
-  "upcoming_matches": 33,
+  "live_matches": 7,
+  "upcoming_matches": 31,
   "matches": [
     {
       "category": "Cricket",
@@ -15,6 +15,17 @@
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
       "language": "ENGLISH",
       "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251565_eng.sonuxs.m3u8"
+    },
+    {
+      "category": "Cricket",
+      "title": "Sharjah Warriorz Vs Mi Emirates",
+      "tournament": null,
+      "match_id": "4251074",
+      "status": "LIVE",
+      "startTime": null,
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251074_53162_SW_MIE_FC-APP.jpg",
+      "language": "ENGLISH",
+      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251074_eng.sonuxs.m3u8"
     },
     {
       "category": "Football",
@@ -61,6 +72,17 @@
       "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251158_eng.sonuxs.m3u8"
     },
     {
+      "category": "Golf",
+      "title": "Day 1   Featured Groups",
+      "tournament": null,
+      "match_id": "4250891",
+      "status": "LIVE",
+      "startTime": null,
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
+      "language": "ENGLISH",
+      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4250891_eng.sonuxs.m3u8"
+    },
+    {
       "category": "Cricket",
       "title": "Australia vs New Zealand",
       "tournament": "New Zealand tour of Australia, 2026/27",
@@ -68,6 +90,28 @@
       "status": "PAUSED",
       "startTime": "07:50:00 AM 09-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Cricket",
+      "title": "Mumbai Xtreme vs Bihar Yoddhas",
+      "tournament": "Super T10 League 2026",
+      "match_id": "4251566",
+      "status": "UPCOMING",
+      "startTime": "08:00:00 PM 11-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Football",
+      "title": "Al-Kholood Club vs Al Hilal SFC",
+      "tournament": "Roshn Saudi League 2026-2027",
+      "match_id": "4250988",
+      "status": "UPCOMING",
+      "startTime": "08:20:00 PM 11-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250988_53025_ALK_AHS_FC-Web_1795077037033.png",
       "language": null,
       "cnptv_cdn": null
     },
@@ -84,45 +128,12 @@
     },
     {
       "category": "Cricket",
-      "title": "Sharjah Warriorz vs MI Emirates",
-      "tournament": "DP World ILT20 2026",
-      "match_id": "4251074",
-      "status": "UPCOMING",
-      "startTime": "08:00:00 PM 11-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251074_53162_SW_MIE_FC-WEB.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Cricket",
-      "title": "Mumbai Xtreme vs Bihar Yoddhas",
-      "tournament": "Super T10 League 2026",
-      "match_id": "4251566",
-      "status": "UPCOMING",
-      "startTime": "08:00:00 PM 11-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Cricket",
       "title": "Danube Titans  Women vs OCA Strikers Women",
       "tournament": "Oman Women's D20, 2026",
       "match_id": "4250926",
       "status": "UPCOMING",
       "startTime": "08:30:00 PM 11-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Football",
-      "title": "Al-Kholood Club vs Al Hilal SFC",
-      "tournament": "Roshn Saudi League 2026-2027",
-      "match_id": "4250988",
-      "status": "UPCOMING",
-      "startTime": "08:20:00 PM 11-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250988_53025_ALK_AHS_FC-Web_1795077037033.png",
       "language": null,
       "cnptv_cdn": null
     },
@@ -182,17 +193,6 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Hockey",
-      "title": "Great Britain vs France",
-      "tournament": "FIH Pro League Men's Season 8 2026",
-      "match_id": "4251353",
-      "status": "UPCOMING",
-      "startTime": "03:30:00 AM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
       "category": "Cricket",
       "title": "Chennai Kings vs Delhi Legends",
       "tournament": "Super T10 League 2026",
@@ -211,6 +211,17 @@
       "status": "UPCOMING",
       "startTime": "11:30:00 AM 12-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251097_53163_MUT_MAT_fc-web.jpg",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Hockey",
+      "title": "Great Britain vs France",
+      "tournament": "FIH Pro League Men's Season 8 2026",
+      "match_id": "4251353",
+      "status": "UPCOMING",
+      "startTime": "03:30:00 AM 12-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
       "language": null,
       "cnptv_cdn": null
     },
@@ -255,17 +266,6 @@
       "status": "UPCOMING",
       "startTime": "12:30:00 AM 12-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4250777_53038_TOT-W_CHL-W_fc-web.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Golf",
-      "title": "Day 1 - Featured Groups",
-      "tournament": "Grant Thornton Invitational 2026",
-      "match_id": "4250891",
-      "status": "UPCOMING",
-      "startTime": "07:30:00 PM 11-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
       "language": null,
       "cnptv_cdn": null
     },
@@ -370,17 +370,6 @@
     },
     {
       "category": "Football",
-      "title": "Chelsea F.C. Women vs London City Lionesses",
-      "tournament": "Barclays Women's Super League 2026-27",
-      "match_id": "4250778",
-      "status": "UPCOMING",
-      "startTime": "06:15:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250778_53038_CHE-W_LCL_fc-web.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Football",
       "title": "Villarreal CF vs Rayo Vallecano",
       "tournament": "LALIGA 2026-27",
       "match_id": "4247721",
@@ -391,13 +380,13 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Golf",
-      "title": "Day 1 - World Feed",
-      "tournament": "Grant Thornton Invitational 2026",
-      "match_id": "4250890",
+      "category": "Football",
+      "title": "Chelsea F.C. Women vs London City Lionesses",
+      "tournament": "Barclays Women's Super League 2026-27",
+      "match_id": "4250778",
       "status": "UPCOMING",
-      "startTime": "11:30:00 PM 11-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
+      "startTime": "06:15:00 PM 12-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250778_53038_CHE-W_LCL_fc-web.jpg",
       "language": null,
       "cnptv_cdn": null
     },
@@ -409,6 +398,17 @@
       "status": "UPCOMING",
       "startTime": "07:00:00 PM 12-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Kabaddi-old-copy.jpg",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Golf",
+      "title": "Day 1 - World Feed",
+      "tournament": "Grant Thornton Invitational 2026",
+      "match_id": "4250890",
+      "status": "UPCOMING",
+      "startTime": "11:30:00 PM 11-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
       "language": null,
       "cnptv_cdn": null
     },
