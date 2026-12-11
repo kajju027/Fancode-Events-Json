@@ -1,43 +1,10 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "11/12/2026, 8:04:57 am",
-  "total_matches": 38,
-  "live_matches": 5,
+  "updatedAt": "11/12/2026, 8:10:06 am",
+  "total_matches": 37,
+  "live_matches": 4,
   "upcoming_matches": 33,
   "matches": [
-    {
-      "category": "Cricket",
-      "title": "Pakistan Women Vs West Indies Women",
-      "tournament": null,
-      "match_id": "4251261",
-      "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/1080p.m3u8",
-        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/index.m3u8",
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/1080p.m3u8"
-          },
-          "cookie": null,
-          "expires": null,
-          "expire_date": null
-        }
-      }
-    },
     {
       "category": "Cricket",
       "title": "Australia Vs New Zealand",
@@ -72,17 +39,17 @@
       }
     },
     {
-      "category": "Hockey",
-      "title": "Argentina Women Vs Great Britain Women",
+      "category": "Cricket",
+      "title": "Pakistan Women Vs West Indies Women",
       "tournament": null,
-      "match_id": "4251422",
+      "match_id": "4251261",
       "status": "LIVE",
       "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251422_53183_ARG-W_GBR-W_FC-App.jpg",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
       "language": "ENGLISH",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251422_english_hls_cae97b973026283_2ta-di_h264/1080p.m3u8",
-        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251422_english_hls_cae97b973026283_2ta-di_h264/index.m3u8",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
@@ -91,12 +58,12 @@
       "auto_streams": {
         "ENGLISH": {
           "streams": {
-            "240p": "https://in-mc-vod.fancode.com/mumbai/4251422_english_hls_cae97b973026283_2ta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-vod.fancode.com/mumbai/4251422_english_hls_cae97b973026283_2ta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-vod.fancode.com/mumbai/4251422_english_hls_cae97b973026283_2ta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-vod.fancode.com/mumbai/4251422_english_hls_cae97b973026283_2ta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-vod.fancode.com/mumbai/4251422_english_hls_cae97b973026283_2ta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251422_english_hls_cae97b973026283_2ta-di_h264/1080p.m3u8"
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/1080p.m3u8"
           },
           "cookie": null,
           "expires": null,
