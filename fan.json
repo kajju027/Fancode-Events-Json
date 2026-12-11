@@ -1,6 +1,6 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "11/12/2026, 6:52:36 am",
+  "updatedAt": "11/12/2026, 7:13:19 am",
   "total_matches": 38,
   "live_matches": 4,
   "upcoming_matches": 34,
@@ -30,10 +30,10 @@
     {
       "category": "Badminton",
       "title": "Court 1",
-      "tournament": "HSBC BWF World Tour Finals China 2026",
+      "tournament": null,
       "match_id": "4251341",
       "status": "LIVE",
-      "startTime": "07:00:00 AM 11-12-2026",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
       "language": "ENGLISH",
       "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251341_eng.sonuxs.m3u8"
@@ -41,10 +41,10 @@
     {
       "category": "Badminton",
       "title": "Court 2",
-      "tournament": "HSBC BWF World Tour Finals China 2026",
+      "tournament": null,
       "match_id": "4251342",
       "status": "LIVE",
-      "startTime": "07:00:00 AM 11-12-2026",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
       "language": "ENGLISH",
       "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251342_eng.sonuxs.m3u8"
@@ -182,6 +182,17 @@
       "cnptv_cdn": null
     },
     {
+      "category": "Hockey",
+      "title": "Great Britain vs France",
+      "tournament": "FIH Pro League Men's Season 8 2026",
+      "match_id": "4251353",
+      "status": "UPCOMING",
+      "startTime": "03:30:00 AM 12-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
       "category": "Football",
       "title": "Everton Women vs Arsenal Women",
       "tournament": "Barclays Women's Super League 2026-27",
@@ -200,17 +211,6 @@
       "status": "UPCOMING",
       "startTime": "12:30:00 AM 12-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4250777_53038_TOT-W_CHL-W_fc-web.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Hockey",
-      "title": "Great Britain vs France",
-      "tournament": "FIH Pro League Men's Season 8 2026",
-      "match_id": "4251353",
-      "status": "UPCOMING",
-      "startTime": "03:30:00 AM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
       "language": null,
       "cnptv_cdn": null
     },
@@ -347,17 +347,6 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Badminton",
-      "title": "Semi-Final 1: Court 1",
-      "tournament": "HSBC BWF World Tour Finals China 2026",
-      "match_id": "4251345",
-      "status": "UPCOMING",
-      "startTime": "07:00:00 AM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
       "category": "Cricket",
       "title": "Bengaluru Thunders vs UP Challengers",
       "tournament": "Super T10 League 2026",
@@ -369,6 +358,17 @@
       "cnptv_cdn": null
     },
     {
+      "category": "Badminton",
+      "title": "Semi-Final 1: Court 1",
+      "tournament": "HSBC BWF World Tour Finals China 2026",
+      "match_id": "4251345",
+      "status": "UPCOMING",
+      "startTime": "07:00:00 AM 12-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
       "category": "Football",
       "title": "Auckland vs Sydney FC",
       "tournament": "A-League 2026-27",
@@ -376,17 +376,6 @@
       "status": "UPCOMING",
       "startTime": "09:30:00 AM 12-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4249870_53101_AFC_SYD_fc-Web_1792223292653.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Golf",
-      "title": "Day 1 - Featured Groups",
-      "tournament": "Grant Thornton Invitational 2026",
-      "match_id": "4250891",
-      "status": "UPCOMING",
-      "startTime": "07:30:00 PM 11-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
       "language": null,
       "cnptv_cdn": null
     },
@@ -409,6 +398,17 @@
       "status": "UPCOMING",
       "startTime": "04:00:00 PM 12-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251098_53163_IAI_YSG_fc-web.jpg",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Golf",
+      "title": "Day 1 - Featured Groups",
+      "tournament": "Grant Thornton Invitational 2026",
+      "match_id": "4250891",
+      "status": "UPCOMING",
+      "startTime": "07:30:00 PM 11-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
       "language": null,
       "cnptv_cdn": null
     },
