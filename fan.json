@@ -1,9 +1,9 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "12/12/2026, 9:31:35 pm",
+  "updatedAt": "12/12/2026, 9:41:47 pm",
   "total_matches": 38,
-  "live_matches": 6,
-  "upcoming_matches": 32,
+  "live_matches": 7,
+  "upcoming_matches": 31,
   "matches": [
     {
       "category": "Cricket",
@@ -67,9 +67,20 @@
       "match_id": "4251204",
       "status": "LIVE",
       "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
+      "image": "https://images.fancode.com/aig/match/v1797091096300/4251204_CASACARDS_SPORTY_APP.png",
       "language": "ENGLISH",
       "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251204_eng.sonuxs.m3u8"
+    },
+    {
+      "category": "Golf",
+      "title": "Day 2   Featured Groups",
+      "tournament": null,
+      "match_id": "4250893",
+      "status": "LIVE",
+      "startTime": null,
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
+      "language": "ENGLISH",
+      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4250893_eng.sonuxs.m3u8"
     },
     {
       "category": "Cricket",
@@ -237,17 +248,6 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Football",
-      "title": "Las Palmas vs RC Celta Fortuna",
-      "tournament": "LALIGA Hypermotion 2026-27",
-      "match_id": "4251313",
-      "status": "UPCOMING",
-      "startTime": "01:30:00 AM 13-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
       "category": "Cricket",
       "title": "Bengaluru Thunders vs Delhi Legends",
       "tournament": "Super T10 League 2026",
@@ -259,13 +259,13 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Golf",
-      "title": "Day 2 - Featured Groups",
-      "tournament": "Grant Thornton Invitational 2026",
-      "match_id": "4250893",
+      "category": "Football",
+      "title": "Las Palmas vs RC Celta Fortuna",
+      "tournament": "LALIGA Hypermotion 2026-27",
+      "match_id": "4251313",
       "status": "UPCOMING",
-      "startTime": "09:45:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
+      "startTime": "01:30:00 AM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
       "language": null,
       "cnptv_cdn": null
     },
