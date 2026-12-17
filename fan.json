@@ -1,9 +1,9 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "17/12/2026, 10:41:35 pm",
-  "total_matches": 36,
+  "updatedAt": "17/12/2026, 10:43:29 pm",
+  "total_matches": 37,
   "live_matches": 5,
-  "upcoming_matches": 31,
+  "upcoming_matches": 32,
   "matches": [
     {
       "category": "Cricket",
@@ -52,13 +52,24 @@
     {
       "category": "Hockey",
       "title": "Spain Women Vs Belgium Women",
-      "tournament": "FIH Pro League Women's Season 8 2026",
+      "tournament": null,
       "match_id": "4251431",
       "status": "LIVE",
-      "startTime": "10:30:00 PM 17-12-2026",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251431_53183_SPA-W_BEL-W_FC-App.jpg",
       "language": "ENGLISH",
       "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251431_eng.sonuxs.m3u8"
+    },
+    {
+      "category": "Cricket",
+      "title": "West Indies Women vs Pakistan Women",
+      "tournament": "Pakistan Women tour of West Indies, 2026",
+      "match_id": "4251264",
+      "status": "UPCOMING",
+      "startTime": "11:30:00 PM 17-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png",
+      "language": null,
+      "cnptv_cdn": null
     },
     {
       "category": "Cricket",
@@ -79,17 +90,6 @@
       "status": "PAUSED",
       "startTime": "01:30:00 PM 17-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Cricket",
-      "title": "West Indies Women vs Pakistan Women",
-      "tournament": "Pakistan Women tour of West Indies, 2026",
-      "match_id": "4251264",
-      "status": "UPCOMING",
-      "startTime": "11:30:00 PM 17-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png",
       "language": null,
       "cnptv_cdn": null
     },
@@ -314,17 +314,6 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Football",
-      "title": "Sydney FC vs Perth Glory",
-      "tournament": "A-League 2026-27",
-      "match_id": "4249874",
-      "status": "UPCOMING",
-      "startTime": "02:10:00 PM 18-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249874_53101_SYD_PG_fc-Web_1792223294859.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
       "category": "Cricket",
       "title": "Tasmania Women vs Victoria Women",
       "tournament": "Women's National Cricket League, 2026-27",
@@ -332,6 +321,17 @@
       "status": "UPCOMING",
       "startTime": "05:00:00 AM 19-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Football",
+      "title": "Sydney FC vs Perth Glory",
+      "tournament": "A-League 2026-27",
+      "match_id": "4249874",
+      "status": "UPCOMING",
+      "startTime": "02:10:00 PM 18-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249874_53101_SYD_PG_fc-Web_1792223294859.jpg",
       "language": null,
       "cnptv_cdn": null
     },
@@ -398,6 +398,17 @@
       "status": "UPCOMING",
       "startTime": "12:00:00 PM 19-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Cricket",
+      "title": "Jwala Kings vs Ganga Warriors",
+      "tournament": "Haridwar T20 League 2026",
+      "match_id": "4251653",
+      "status": "UPCOMING",
+      "startTime": "01:00:00 PM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251653_53191_JWK_GAW_FC-Web.png",
       "language": null,
       "cnptv_cdn": null
     }
