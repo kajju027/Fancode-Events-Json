@@ -1,20 +1,20 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "19/12/2026, 4:31:23 am",
+  "updatedAt": "19/12/2026, 4:51:43 am",
   "total_matches": 36,
-  "live_matches": 0,
-  "upcoming_matches": 36,
+  "live_matches": 1,
+  "upcoming_matches": 35,
   "matches": [
     {
       "category": "Cricket",
-      "title": "Tasmania Women vs Victoria Women",
-      "tournament": "Women's National Cricket League, 2026-27",
+      "title": "Tasmania Women Vs Victoria Women",
+      "tournament": null,
       "match_id": "4249538",
-      "status": "UPCOMING",
-      "startTime": "05:00:00 AM 19-12-2026",
+      "status": "LIVE",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg",
-      "language": null,
-      "cnptv_cdn": null
+      "language": "ENGLISH",
+      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4249538_eng.sonuxs.m3u8"
     },
     {
       "category": "Cricket",
@@ -336,17 +336,6 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Hockey",
-      "title": "Spain Women vs Germany Women",
-      "tournament": "FIH Pro League Women's Season 8 2026",
-      "match_id": "4251433",
-      "status": "UPCOMING",
-      "startTime": "09:30:00 PM 19-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251433_53183_SPA-W_GER-W_FC-WEB.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
       "category": "Cricket",
       "title": "Namibia vs United Arab Emirates",
       "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
@@ -365,6 +354,17 @@
       "status": "UPCOMING",
       "startTime": "08:45:00 AM 20-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251199_53172_ITA_JSY_FC-Web.png",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Hockey",
+      "title": "Spain Women vs Germany Women",
+      "tournament": "FIH Pro League Women's Season 8 2026",
+      "match_id": "4251433",
+      "status": "UPCOMING",
+      "startTime": "09:30:00 PM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251433_53183_SPA-W_GER-W_FC-WEB.jpg",
       "language": null,
       "cnptv_cdn": null
     },
