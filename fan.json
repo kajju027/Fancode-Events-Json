@@ -1,9 +1,9 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "18/12/2026, 6:06:26 pm",
+  "updatedAt": "18/12/2026, 6:26:57 pm",
   "total_matches": 35,
-  "live_matches": 2,
-  "upcoming_matches": 33,
+  "live_matches": 1,
+  "upcoming_matches": 34,
   "matches": [
     {
       "category": "Cricket",
@@ -15,17 +15,6 @@
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251652_53191_GAW_HKP_FC-App.png",
       "language": "ENGLISH",
       "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251652_eng.sonuxs.m3u8"
-    },
-    {
-      "category": "Live Events",
-      "title": "Knockout Phase Draw",
-      "tournament": null,
-      "match_id": "4251349",
-      "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/ii.png",
-      "language": "ENGLISH",
-      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251349_eng.sonuxs.m3u8"
     },
     {
       "category": "Cricket",
@@ -369,17 +358,6 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Football",
-      "title": "Al-Qadsiah FC vs Al-Ahli Saudi FC",
-      "tournament": "Saudi Super Cup 2026",
-      "match_id": "4250883",
-      "status": "UPCOMING",
-      "startTime": "09:30:00 PM 19-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/saudi-semi-miniv.png",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
       "category": "Cricket",
       "title": "Sri Lanka Women vs Australia Women",
       "tournament": "Australia Women tour of Sri Lanka, 2026",
@@ -387,6 +365,28 @@
       "status": "UPCOMING",
       "startTime": "10:00:00 AM 20-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/SL-vs-AUS-Web.png",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Cricket",
+      "title": "Philippines vs Thailand",
+      "tournament": "Thailand T20I Invitational 2026",
+      "match_id": "4251681",
+      "status": "UPCOMING",
+      "startTime": "08:00:00 AM 20-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Football",
+      "title": "Al-Qadsiah FC vs Al-Ahli Saudi FC",
+      "tournament": "Saudi Super Cup 2026",
+      "match_id": "4250883",
+      "status": "UPCOMING",
+      "startTime": "09:30:00 PM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/saudi-semi-miniv.png",
       "language": null,
       "cnptv_cdn": null
     }
