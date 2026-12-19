@@ -1,10 +1,21 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "19/12/2026, 7:37:25 am",
+  "updatedAt": "19/12/2026, 7:52:45 am",
   "total_matches": 36,
-  "live_matches": 2,
-  "upcoming_matches": 34,
+  "live_matches": 3,
+  "upcoming_matches": 33,
   "matches": [
+    {
+      "category": "Cricket",
+      "title": "New Zealand Vs Australia",
+      "tournament": null,
+      "match_id": "4250960",
+      "status": "LIVE",
+      "startTime": null,
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
+      "language": "ENGLISH",
+      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4250960_eng.sonuxs.m3u8"
+    },
     {
       "category": "Cricket",
       "title": "Tasmania Women Vs Victoria Women",
@@ -18,14 +29,14 @@
     },
     {
       "category": "Cricket",
-      "title": "New Zealand Vs Australia",
-      "tournament": null,
-      "match_id": "4250960",
+      "title": "Singapore Vs Philippines",
+      "tournament": "Thailand T20I Invitational 2026",
+      "match_id": "4251679",
       "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
+      "startTime": "08:00:00 AM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
       "language": "ENGLISH",
-      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4250960_eng.sonuxs.m3u8"
+      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251679_eng.sonuxs.m3u8"
     },
     {
       "category": "Cricket",
@@ -46,17 +57,6 @@
       "status": "UPCOMING",
       "startTime": "01:45:00 PM 19-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251272_53175_THU_SIX_fc-web_1797426126370.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Cricket",
-      "title": "Singapore vs Philippines",
-      "tournament": "Thailand T20I Invitational 2026",
-      "match_id": "4251679",
-      "status": "UPCOMING",
-      "startTime": "08:00:00 AM 19-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
       "language": null,
       "cnptv_cdn": null
     },
