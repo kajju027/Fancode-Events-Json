@@ -1,8 +1,8 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "19/12/2026, 5:54:13 am",
-  "total_matches": 35,
-  "live_matches": 1,
+  "updatedAt": "19/12/2026, 6:02:58 am",
+  "total_matches": 36,
+  "live_matches": 2,
   "upcoming_matches": 34,
   "matches": [
     {
@@ -15,6 +15,17 @@
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg",
       "language": "ENGLISH",
       "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4249538_eng.sonuxs.m3u8"
+    },
+    {
+      "category": "Cricket",
+      "title": "New Zealand Vs Australia",
+      "tournament": null,
+      "match_id": "4250960",
+      "status": "LIVE",
+      "startTime": null,
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
+      "language": "ENGLISH",
+      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4250960_eng.sonuxs.m3u8"
     },
     {
       "category": "Cricket",
@@ -281,28 +292,6 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Football",
-      "title": "Wellington Phoenix vs Auckland",
-      "tournament": "A-League 2026-27",
-      "match_id": "4249875",
-      "status": "UPCOMING",
-      "startTime": "09:30:00 AM 19-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249875_53101_WEL_AFC_fc-Web_1792223293367.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
-      "category": "Football",
-      "title": "Brisbane Roar vs Western Sydney Wanderers",
-      "tournament": "A-League 2026-27",
-      "match_id": "4249876",
-      "status": "UPCOMING",
-      "startTime": "11:30:00 AM 19-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249876_53101_BRB_SYW_fc-Web_1792223292296.jpg",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
       "category": "Cricket",
       "title": "Namibia vs United Arab Emirates",
       "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
@@ -321,6 +310,28 @@
       "status": "UPCOMING",
       "startTime": "08:45:00 AM 20-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251199_53172_ITA_JSY_FC-Web.png",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Football",
+      "title": "Wellington Phoenix vs Auckland",
+      "tournament": "A-League 2026-27",
+      "match_id": "4249875",
+      "status": "UPCOMING",
+      "startTime": "09:30:00 AM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249875_53101_WEL_AFC_fc-Web_1792223293367.jpg",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Football",
+      "title": "Brisbane Roar vs Western Sydney Wanderers",
+      "tournament": "A-League 2026-27",
+      "match_id": "4249876",
+      "status": "UPCOMING",
+      "startTime": "11:30:00 AM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249876_53101_BRB_SYW_fc-Web_1792223292296.jpg",
       "language": null,
       "cnptv_cdn": null
     },
