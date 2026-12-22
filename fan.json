@@ -1,32 +1,10 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "22/12/2026, 6:23:40 pm",
-  "total_matches": 39,
-  "live_matches": 4,
+  "updatedAt": "22/12/2026, 6:42:04 pm",
+  "total_matches": 38,
+  "live_matches": 3,
   "upcoming_matches": 35,
   "matches": [
-    {
-      "category": "Cricket",
-      "title": "Melbourne Renegades Vs Sydney Sixers",
-      "tournament": null,
-      "match_id": "4251275",
-      "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251275_53175_SIX_REN_fc-app_1797426126802.jpg",
-      "language": "ENGLISH",
-      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251275_eng.sonuxs.m3u8"
-    },
-    {
-      "category": "Cricket",
-      "title": "Ganga Warriors Vs Jwala Kings",
-      "tournament": null,
-      "match_id": "4251659",
-      "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Mini_1797882309858.png",
-      "language": "ENGLISH",
-      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251659_eng.sonuxs.m3u8"
-    },
     {
       "category": "Cricket",
       "title": "Majees Titans Vs Royal Oman Stallions",
@@ -39,15 +17,26 @@
       "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251115_eng.sonuxs.m3u8"
     },
     {
-      "category": "Live Events",
-      "title": "Auction",
+      "category": "Cricket",
+      "title": "Roorkee Striker Vs Bhagwanpur Heroes",
       "tournament": null,
-      "match_id": "4251758",
+      "match_id": "4251660",
       "status": "LIVE",
       "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/MTCC-League-Auction-2027-Web.png",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251651_53191_ROS_BHW_FC-Web.png",
       "language": "ENGLISH",
-      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251758_eng.sonuxs.m3u8"
+      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251660_eng.sonuxs.m3u8"
+    },
+    {
+      "category": "Hockey",
+      "title": "Spain Women Vs Belgium Women",
+      "tournament": null,
+      "match_id": "4251437",
+      "status": "LIVE",
+      "startTime": null,
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251437_53183_SPA-W_BEL-W_FC-App.jpg",
+      "language": "ENGLISH",
+      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4251437_eng.sonuxs.m3u8"
     },
     {
       "category": "Cricket",
@@ -105,17 +94,6 @@
       "cnptv_cdn": null
     },
     {
-      "category": "Golf",
-      "title": "DET vs NY",
-      "tournament": "WTGL 2026",
-      "match_id": "4250624",
-      "status": "UPCOMING",
-      "startTime": "06:30:00 AM 23-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
-      "language": null,
-      "cnptv_cdn": null
-    },
-    {
       "category": "Football",
       "title": "Al-Ahli Saudi FC vs Al-Nassr FC",
       "tournament": "Saudi Super Cup 2026",
@@ -123,6 +101,17 @@
       "status": "UPCOMING",
       "startTime": "09:30:00 PM 23-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Saudi-Super-cup-Final-Web.png",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Golf",
+      "title": "DET vs NY",
+      "tournament": "WTGL 2026",
+      "match_id": "4250624",
+      "status": "UPCOMING",
+      "startTime": "06:30:00 AM 23-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
       "language": null,
       "cnptv_cdn": null
     },
