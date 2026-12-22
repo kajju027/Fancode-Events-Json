@@ -1,21 +1,10 @@
 {
   "name": "CNP-TV FanCode Playlist",
-  "updatedAt": "22/12/2026, 8:07:48 am",
+  "updatedAt": "22/12/2026, 8:48:33 am",
   "total_matches": 36,
-  "live_matches": 1,
-  "upcoming_matches": 35,
+  "live_matches": 0,
+  "upcoming_matches": 36,
   "matches": [
-    {
-      "category": "Golf",
-      "title": "La Vs Det",
-      "tournament": null,
-      "match_id": "4250623",
-      "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Minin.png",
-      "language": "ENGLISH",
-      "cnptv_cdn": "https://in-mc-flive.pages.dev/cnp-tv/4250623_eng.sonuxs.m3u8"
-    },
     {
       "category": "Cricket",
       "title": "Sydney Sixers vs Melbourne Renegades",
@@ -398,6 +387,17 @@
       "status": "UPCOMING",
       "startTime": "09:30:00 PM 27-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4248716_53053_ANF_AWS_fc-Web.jpg",
+      "language": null,
+      "cnptv_cdn": null
+    },
+    {
+      "category": "Golf",
+      "title": "BOS vs DET",
+      "tournament": "TGL Season 3",
+      "match_id": "4251246",
+      "status": "UPCOMING",
+      "startTime": "11:30:00 PM 27-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Golf-old.jpg",
       "language": null,
       "cnptv_cdn": null
     }
